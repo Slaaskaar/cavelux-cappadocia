@@ -1,0 +1,795 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #120E0B; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(62, 50, 42, 0.85); 
+    padding: 25px 6%;
+    position: fixed; 
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px); 
+}
+
+.navli {
+    display: flex;
+    list-style: none;
+    gap: 50px; 
+}
+
+.navitem {
+    text-decoration: none;
+    color: #F9F6F0; 
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.navitem:hover {
+    color: #E5A93C; 
+}
+
+.navbtn {
+    display: flex;
+}
+
+.btnnav {
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 30px;
+    background-color: #E5A93C;
+    color: #3E322A;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.btnnav:hover {
+    background-color: #F9F6F0;
+    color: #120E0B;
+    transform: translateY(-2px);
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center; 
+    overflow: auto;
+}
+
+.herofoto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1d/34/ce/ed/hanedan-cappadocia-suites.jpg?w=1400&h=800&s=1);
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60%; 
+    height: 100%;
+    background: rgba(18, 14, 11, 0.6); 
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(15px);
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    padding-left: 8%; 
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+}
+
+.heroh1 {
+    font-family: 'Cinzel', serif;
+    font-size: 3rem;
+    color: #F9F6F0;
+    line-height: 1.3;
+    text-align: left; 
+    font-weight: 400;
+    margin-bottom: 35px; 
+}
+
+.herobtn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #E5A93C; 
+    color: #120E0B;
+    padding: 16px 36px;
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 4px; 
+    transition: all 0.4s ease;
+    margin-top: 15px;
+    width: fit-content; 
+    order: 2; 
+}
+
+.herobtn:hover {
+    background-color: #F9F6F0;
+    color: #3E322A;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(229, 169, 60, 0.3);
+}
+
+.heroh2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.1rem;
+    color: #A89F95; 
+    font-weight: 300;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    order: 1; 
+    margin-bottom: 15px;
+}
+
+.heroh2::after {
+    content: " →";
+    color: #E5A93C;
+    transition: margin-left 0.3s ease;
+}
+
+.hero-content:hover .heroh2::after {
+    margin-left: 8px; 
+}
+
+.ortalan {
+    position: relative; 
+    z-index: 5;         
+    padding: 160px 8%;
+    background-color: #2A2420; 
+    color: #F9F6F0;            
+}
+
+.ortalanbaş {
+    max-width: 600px;
+    margin-bottom: 100px;
+}
+
+.ortalanbaş h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: #E5A93C; 
+    margin-bottom: 25px;
+}
+
+.oda-grid {
+    display: grid;
+    gap: 30px;
+    padding: 60px;
+    background-color: #120E0B;
+    max-width: 900px; 
+    margin: 0 auto;
+}
+
+.oda-kart {
+    background-color: #1a1512;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+
+.oda-kart:hover {
+    transform: translateY(-5px);
+}
+
+.oda-foto {
+    position: relative; 
+    width: 100%;
+    height: 260px;
+}
+
+.oda-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.odayazi {
+    position: absolute; 
+    top: 15px; 
+    left: 15px; 
+    background-color: #E5A93C; 
+    color: #120E0B; 
+    padding: 6px 12px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.oda-content {
+    padding: 25px;
+}
+
+.oda-baslik {
+    font-family: 'Cinzel', serif;
+    color: #F9F6F0; 
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.oda-icerik {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.oda-öz {
+    font-size: 0.8rem;
+    color: #A89F95;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.oda-anlatım {
+    color: #CDC5BC;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.oda-footer {
+    padding: 0 25px 25px 25px; 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    border-top: 1px solid rgba(255, 255, 255, 0.05); 
+    padding-top: 15px;
+}
+
+.oda-ucret {
+    display: flex;
+    flex-direction: column;
+}
+
+.ücret-yazı {
+    font-size: 0.75rem;
+    color: #A89F95;
+    text-transform: uppercase;
+}
+
+.ücret-fiyat {
+    font-size: 1.2rem;
+    color: #E5A93C; 
+    font-weight: 600;
+}
+
+.odabtn {
+    text-decoration: none; 
+    background-color: transparent; 
+    color: #F9F6F0;
+    border: 1px solid #E5A93C; 
+    padding: 10px 20px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.odabtn:hover {
+    background-color: #E5A93C; 
+    color: #120E0B;
+}
+
+.footer-p {
+    color: #c5a880;
+    text-align: center;
+    padding: 40px;
+    letter-spacing: 3px;
+    background-color: #090706;
+    border-top: 1px solid rgba(255,255,255,0.02);
+}
+
+.footer-p p {
+    font-size: 0.9rem;
+}
+
+.gastornomi {
+    padding: 160px 8%;
+    background-color: #0d0d0d;
+    position: relative;
+    overflow: hidden;
+}
+
+.gastronomi-container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr; 
+    gap: 100px;
+    align-items: center;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.gastornomi-fotoalan {
+    position: relative;
+    padding: 20px;
+}
+
+.gastronomi-img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    z-index: 2;
+    position: relative;
+    filter: grayscale(20%) brightness(0.9); 
+    transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.frame-deco {
+    position: absolute;
+    top: 0;
+    left: 40px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(197, 168, 128, 0.3); 
+    z-index: 1;
+    pointer-events: none; 
+    transition: all 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.gastornomi-fotoalan:hover .gastronomi-img {
+    transform: translate(-10px, -10px);
+}
+
+.gastornomi-fotoalan:hover .frame-deco {
+    transform: translate(10px, 10px);
+    border-color: rgba(197, 168, 128, 0.7);
+}
+
+.gastronomi-badge {
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    color: #c5a880;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.gastronomi-content h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 3.5rem;
+    color: #fff;
+    margin-bottom: 25px;
+    line-height: 1.1;
+}
+
+.gastronomi-highlight {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.4rem;
+    color: #c5a880;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.gastronomi-text {
+    font-size: 0.95rem;
+    color: #b3b3b3;
+    font-weight: 300;
+    margin-bottom: 40px;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.gastronomi-meta {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 0;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.gastronomi-item {
+    font-size: 0.85rem;
+    color: #999;
+    line-height: 1.5;
+}
+
+.gastronomi-item strong {
+    color: #c5a880;
+    font-weight: 500;
+}
+
+.deneyim {
+    padding: 160px 8% 80px 8%;
+    background-color: #120E0B;
+    position: relative;
+    overflow: hidden;
+    color: #CDC5BC;
+}
+
+.deneyim-head {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px auto;
+    background-color: rgba(62, 50, 42, 0.4); 
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid rgba(229, 169, 60, 0.15);
+}
+
+.deneyim-h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.2rem;
+    color: #E5A93C;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.deneyim-p {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: 1px;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #CDC5BC;
+}
+
+.deneyim-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.deneyim-card {
+    background-color: #1A1512;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    transition: all 0.4s ease;
+}
+
+.deneyim-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(229, 169, 60, 0.3);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.deneyim-fotoalan {
+    position: relative; 
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+}
+
+.deneyim-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8);
+    transition: transform 0.6s ease;
+}
+
+.deneyim-card:hover .deneyim-img {
+    transform: scale(1.06);
+}
+
+.deneyim-badge {
+    position: absolute; 
+    top: 20px; 
+    left: 20px; 
+    background-color: #E5A93C; 
+    color: #120E0B; 
+    padding: 6px 14px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    z-index: 5;
+}
+
+.sarap-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.sarap-baslık {
+    font-family: 'Cinzel', serif;
+    color: #F9F6F0; 
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.sarap-icerik {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.sarap-item {
+    font-size: 0.8rem;
+    color: #E5A93C;
+    background-color: rgba(229, 169, 60, 0.08);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.sarap-anlatım {
+    color: #A89F95;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.sarap-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.04); 
+    padding-top: 20px;
+}
+
+.sarap-ucret {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sarap-yazı {
+    font-size: 0.75rem;
+    color: #A89F95;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.deneyim-btn {
+    text-decoration: none; 
+    background-color: transparent; 
+    color: #F9F6F0;
+    border: 1px solid #E5A93C; 
+    padding: 12px 20px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.deneyim-btn:hover {
+    background-color: #E5A93C; 
+    color: #120E0B;
+    font-weight: 600;
+}
+
+@media (max-width: 992px) {
+    .gastronomi-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    .heroh1 {
+        font-size: 2.2rem;
+    }
+    .deneyim-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.modal-wrapper {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(18, 14, 11, 0.85);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(8px);
+}
+
+.modal-kutu {
+    background-color: #1A1512;
+    border: 1px solid rgba(229, 169, 60, 0.3);
+    padding: 40px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+}
+
+.modal-kapat {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: #A89F95;
+    font-size: 28px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.modal-kapat:hover {
+    color: #E5A93C;
+}
+
+.modal-baslik {
+    font-family: 'Cinzel', serif;
+    color: #F9F6F0;
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-grup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-grup label {
+    color: #CDC5BC;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-grup input, .form-grup select {
+    background-color: #2A2420;
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 12px;
+    border-radius: 6px;
+    color: #F9F6F0;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-grup input:focus, .form-grup select:focus {
+    border-color: #E5A93C;
+}
+
+.hata-mesaji {
+    color: #ff4d4d;
+    font-size: 0.75rem;
+    margin-top: 2px;
+    min-height: 15px;
+    display: block;
+}
+
+.modal-submit-btn {
+    background-color: #E5A93C;
+    color: #120E0B;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.modal-submit-btn:hover {
+    background-color: #F9F6F0;
+    transform: translateY(-2px);
+}
+
+.rezervasyonlar-section {
+    padding: 60px 8%;
+    background-color: #0d0d0d;
+    border-top: 1px solid rgba(255,255,255,0.03);
+}
+
+.rezervasyonlar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.rez-list-baslik {
+    font-family: 'Cinzel', serif;
+    color: #E5A93C;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.rez-liste-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.rez-kart {
+    background-color: #1A1512;
+    border: 1px solid rgba(255,255,255,0.03);
+    padding: 25px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.rez-kart h4 {
+    font-family: 'Cinzel', serif;
+    color: #F9F6F0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(229, 169, 60, 0.2);
+    padding-bottom: 10px;
+}
+
+.rez-kart p {
+    color: #A89F95;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.rez-kart p strong {
+    color: #CDC5BC;
+}
+
+.rez-sil-btn {
+    background-color: transparent;
+    border: 1px solid #ff4d4d;
+    color: #ff4d4d;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    width: fit-content;
+}
+
+.rez-sil-btn:hover {
+    background-color: #ff4d4d;
+    color: #fff;
+}
